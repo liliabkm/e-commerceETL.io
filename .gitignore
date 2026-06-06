@@ -1,0 +1,14 @@
+# Airflow & Python
+__pycache__/
+*.pyc
+logs/
+airflow.db
+airflow.cfg
+
+# Environnement virtuel
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
